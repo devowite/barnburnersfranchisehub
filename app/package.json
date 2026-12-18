@@ -1,0 +1,54 @@
+{
+  "name": "barnburners-franchise-hub",
+  "version": "0.12.1",
+  "description": "Franchise tracker for Barnburners",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "author": "Barnburners Franchise Hub",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "productName": "Barnburners Franchise Hub",
+  "private": true,
+  "build": {
+    "appId": "fan.barnburners.franchisehub",
+    "productName": "Barnburners Franchise Hub",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "electronLanguages": [
+      "en-US"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Barnburners Franchise Hub",
+      "artifactName": "Barnburners-Franchise-Hub-Setup-${version}.${ext}",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

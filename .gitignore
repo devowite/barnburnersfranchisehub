@@ -1,0 +1,7 @@
+node_modules/
+dist/
+release/
+*.save
+*.save.bak
+*.recovery
+franchise.json
