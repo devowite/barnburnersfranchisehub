@@ -1,7 +1,7 @@
 Unicode true
 !include "MUI2.nsh"
 !define APP "Barnburners Franchise Hub"
-!define VER "0.12.1"
+!define VER "0.15.2"
 !define EXE "Barnburners Franchise Hub.exe"
 !define UN "Software\Microsoft\Windows\CurrentVersion\Uninstall\BarnburnersFranchiseHub"
 Name "${APP}"
@@ -9,7 +9,7 @@ OutFile "..\release\Barnburners-Franchise-Hub-Setup-${VER}.exe"
 InstallDir "$LOCALAPPDATA\Programs\${APP}" ; fixed on purpose: the uninstaller removes this folder
 RequestExecutionLevel user
 SetCompressor /SOLID lzma
-VIProductVersion "0.12.1.0"
+VIProductVersion "0.15.2.0"
 VIAddVersionKey "ProductName" "${APP}"
 VIAddVersionKey "FileDescription" "${APP} setup"
 VIAddVersionKey "FileVersion" "${VER}"
